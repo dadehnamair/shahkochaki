@@ -3,6 +3,13 @@ RewriteEngine on
 # ریدایرکت HTTP->HTTPS عمداً اینجا نیست: TLS را reverse proxy سرور تمام می‌کند
 # و کانتینر فقط HTTP ساده می‌بیند؛ ریدایرکت در این لایه حلقه می‌سازد.
 
+# زبان‌ها: /fa/ /ar/ /tr/ (و /en/ که به پیش‌فرض ریدایرکت می‌شود)
+RewriteRule ^(fa|ar|tr|en)/?$ /index.php?lang=$1 [L,QSA]
+RewriteRule ^(?:(fa|ar|tr)/)?privacy/?$ /privacy.php?lang=$1 [L,QSA]
+RewriteRule ^sitemap\.xml$ /sitemap.php [L]
+RewriteRule ^llms\.txt$ /llms.php [L]
+RewriteRule ^llms-full\.txt$ /llms.php?full=1 [L]
+
 RewriteRule ^api/license/verify$ /app/api/controller/license-api.php [L,QSA]
 RewriteRule ^vscode-persian-copilot$ /pages/VSCode-Persian-Copilot.html [L]
 RewriteRule ^tara-in-person-purchases$ /pages/Tara-In-Person-Purchases.html [L]

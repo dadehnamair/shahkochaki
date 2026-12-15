@@ -1,6 +1,10 @@
 <?php
 
+require __DIR__ . '/../app/lib/bootstrap.php';
+
 header('Content-Type: application/json');
+
+$lang = in_array($_POST['lang'] ?? '', LANGS, true) ? $_POST['lang'] : 'en';
 
 $from = getenv('MAIL_FROM') ?: 'no-reply@localhost';
 $sendTo = getenv('CONTACT_TO');
@@ -20,7 +24,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
 }
 
 if (empty($_POST['g-recaptcha-response'])) {
-    respond('danger', 'Please click on the reCAPTCHA box.');
+    respond('danger', ui('form_captcha', $lang));
 }
 
 // تایید ریکپچا (secret از env، با POST)
@@ -39,12 +43,12 @@ $verify = json_decode((string) curl_exec($c));
 curl_close($c);
 
 if (empty($verify->success)) {
-    respond('danger', 'Robot verification failed, please try again.');
+    respond('danger', ui('form_robot', $lang));
 }
 
 $email = trim($_POST['email'] ?? '');
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
-    respond('danger', 'Please enter a valid email address.');
+    respond('danger', ui('form_email', $lang));
 }
 
 $body = "You have new message from Contact Form<br>\n";
@@ -62,8 +66,8 @@ $headers = implode("\r\n", [
 ]);
 
 if ($sendTo && @mail($sendTo, $subject, $body, $headers)) {
-    respond('success', 'Contact form successfully submitted. Thank you, I will get back to you soon!');
+    respond('success', ui('form_ok', $lang));
 }
 
 error_log('contact_form: mail() failed');
-respond('danger', 'There was an error while submitting the form. Please try again later');
+respond('danger', ui('form_fail', $lang));

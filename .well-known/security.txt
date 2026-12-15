@@ -1,0 +1,4 @@
+Contact: mailto:info@shahkochaki.ir
+Expires: 2027-12-15T00:00:00.000Z
+Preferred-Languages: fa, en
+Canonical: https://shahkochaki.ir/.well-known/security.txt
