@@ -1,0 +1,1628 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>
+      Multi-Language Lorem Generator — Professional Lorem Ipsum for 12 Languages
+    </title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1"
+    />
+    <meta
+      name="description"
+      content="Generate contextual placeholder text in 12 languages with 6 topic-based categories for realistic development mockups"
+    />
+    <meta
+      name="keywords"
+      content="lorem ipsum, multi-language lorem, placeholder text, VSCode extension, development tools, multilingual content, Persian lorem, Arabic lorem, 12 languages"
+    />
+    <meta name="author" content="Ali Shahkochaki" />
+    <link
+      rel="shortcut icon"
+      href="https://raw.githubusercontent.com/shahkochaki/multi-language-lorem-with-categories/main/src/logo.png"
+    />
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://github.com/shahkochaki/multi-language-lorem-with-categories"
+    />
+    <meta
+      property="og:title"
+      content="Multi-Language Lorem Generator — Professional Lorem Ipsum for 12 Languages"
+    />
+    <meta
+      property="og:description"
+      content="Generate contextual placeholder text in 12 languages with 6 topic-based categories for realistic development mockups"
+    />
+    <meta
+      property="og:image"
+      content="https://raw.githubusercontent.com/shahkochaki/multi-language-lorem-with-categories/main/src/logo.png"
+    />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta
+      property="twitter:url"
+      content="https://github.com/shahkochaki/multi-language-lorem-with-categories"
+    />
+    <meta
+      property="twitter:title"
+      content="Multi-Language Lorem Generator — Professional Lorem Ipsum for 12 Languages"
+    />
+    <meta
+      property="twitter:description"
+      content="Generate contextual placeholder text in 12 languages with 6 topic-based categories for realistic development mockups"
+    />
+    <meta
+      property="twitter:image"
+      content="https://raw.githubusercontent.com/shahkochaki/multi-language-lorem-with-categories/main/src/logo.png"
+    />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/font-awesome@6.4.0/css/all.min.css"
+    />
+
+    <style>
+      :root {
+        --primary-color: #2563eb;
+        --secondary-color: #1e40af;
+        --accent-color: #3b82f6;
+        --success-color: #10b981;
+        --warning-color: #f59e0b;
+        --error-color: #ef4444;
+        --gray-50: #f9fafb;
+        --gray-100: #f3f4f6;
+        --gray-200: #e5e7eb;
+        --gray-300: #d1d5db;
+        --gray-600: #4b5563;
+        --gray-700: #374151;
+        --gray-800: #1f2937;
+        --gray-900: #111827;
+        --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+        --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1),
+          0 2px 4px -2px rgb(0 0 0 / 0.1);
+        --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1),
+          0 4px 6px -4px rgb(0 0 0 / 0.1);
+        --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1),
+          0 8px 10px -6px rgb(0 0 0 / 0.1);
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        background: linear-gradient(
+          135deg,
+          var(--gray-50) 0%,
+          var(--gray-100) 100%
+        );
+        color: var(--gray-800);
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+
+      .persian {
+        font-family: "Vazirmatn", sans-serif;
+        direction: rtl;
+        text-align: right;
+      }
+
+      .english {
+        font-family: "Inter", sans-serif;
+        direction: ltr;
+        text-align: left;
+      }
+
+      /* Header */
+      .header {
+        background: linear-gradient(
+          135deg,
+          var(--primary-color) 0%,
+          var(--secondary-color) 100%
+        );
+        color: white;
+        padding: 4rem 0;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .header::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1"/></pattern></defs><rect width="1000" height="1000" fill="url(%23grid)"/></svg>');
+      }
+
+      .header-content {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        position: relative;
+        z-index: 1;
+        text-align: center;
+      }
+
+      .logo {
+        width: 80px;
+        height: 80px;
+        margin: 0 auto 1.5rem;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2rem;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        overflow: hidden;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+      }
+
+      .logo img {
+        width: 60px;
+        height: 60px;
+        object-fit: contain;
+        transition: transform 0.3s ease;
+      }
+
+      .logo:hover img {
+        transform: scale(1.1);
+      }
+
+      .header h1 {
+        font-size: 3rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        background: linear-gradient(45deg, #fff, #e0e7ff);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      .header .subtitle {
+        font-size: 1.25rem;
+        opacity: 0.9;
+        margin-bottom: 2rem;
+      }
+
+      .language-toggle {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        align-items: center;
+        margin-top: 2rem;
+      }
+
+      .language-btn {
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        color: white;
+        padding: 0.5rem 1.5rem;
+        border-radius: 25px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        backdrop-filter: blur(10px);
+        font-weight: 500;
+      }
+
+      .language-btn:hover,
+      .language-btn.active {
+        background: rgba(255, 255, 255, 0.2);
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-lg);
+      }
+
+      /* Container */
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+      }
+
+      /* Section */
+      .section {
+        padding: 4rem 0;
+      }
+
+      .section-title {
+        font-size: 2.5rem;
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 3rem;
+        color: var(--gray-900);
+      }
+
+      .section-subtitle {
+        font-size: 1.125rem;
+        text-align: center;
+        color: var(--gray-600);
+        margin-bottom: 3rem;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      /* Feature Cards */
+      .features-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        margin: 3rem 0;
+      }
+
+      .feature-card {
+        background: white;
+        border-radius: 16px;
+        padding: 2rem;
+        box-shadow: var(--shadow-md);
+        transition: all 0.3s ease;
+        border: 1px solid var(--gray-200);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .feature-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: linear-gradient(
+          90deg,
+          var(--primary-color),
+          var(--accent-color)
+        );
+      }
+
+      .feature-card:hover {
+        transform: translateY(-8px);
+        box-shadow: var(--shadow-xl);
+      }
+
+      .feature-icon {
+        width: 60px;
+        height: 60px;
+        background: linear-gradient(
+          135deg,
+          var(--primary-color),
+          var(--accent-color)
+        );
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 1.5rem;
+        color: white;
+        font-size: 1.5rem;
+      }
+
+      .feature-title {
+        font-size: 1.25rem;
+        font-weight: 600;
+        margin-bottom: 1rem;
+        color: var(--gray-900);
+      }
+
+      .feature-description {
+        color: var(--gray-600);
+        line-height: 1.6;
+      }
+
+      /* Stats */
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 2rem;
+        margin: 3rem 0;
+      }
+
+      .stat-card {
+        text-align: center;
+        padding: 2rem;
+        background: white;
+        border-radius: 12px;
+        box-shadow: var(--shadow-md);
+      }
+
+      .stat-number {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: var(--primary-color);
+        margin-bottom: 0.5rem;
+      }
+
+      .stat-label {
+        color: var(--gray-600);
+        font-weight: 500;
+      }
+
+      /* Installation Section */
+      .installation {
+        background: white;
+        border-radius: 20px;
+        padding: 3rem;
+        margin: 3rem 0;
+        box-shadow: var(--shadow-lg);
+        border: 1px solid var(--gray-200);
+      }
+
+      .install-steps {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+        margin: 2rem 0;
+      }
+
+      .install-step {
+        text-align: center;
+        padding: 1.5rem;
+        border-radius: 12px;
+        background: var(--gray-50);
+        border: 1px solid var(--gray-200);
+      }
+
+      .step-number {
+        width: 40px;
+        height: 40px;
+        background: var(--primary-color);
+        color: white;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 1rem;
+        font-weight: 600;
+      }
+
+      .step-title {
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+        color: var(--gray-900);
+      }
+
+      .step-description {
+        color: var(--gray-600);
+        font-size: 0.875rem;
+      }
+
+      /* CTA Buttons */
+      .cta-buttons {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin: 2rem 0;
+      }
+
+      .btn {
+        padding: 0.75rem 2rem;
+        border-radius: 30px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        border: none;
+        cursor: pointer;
+      }
+
+      .btn-primary {
+        background: linear-gradient(
+          135deg,
+          var(--primary-color),
+          var(--accent-color)
+        );
+        color: white;
+        box-shadow: var(--shadow-md);
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-lg);
+      }
+
+      .btn-secondary {
+        background: white;
+        color: var(--primary-color);
+        border: 2px solid var(--primary-color);
+      }
+
+      .btn-secondary:hover {
+        background: var(--primary-color);
+        color: white;
+        transform: translateY(-2px);
+      }
+
+      /* Footer */
+      .footer {
+        background: var(--gray-900);
+        color: white;
+        padding: 3rem 0 2rem;
+        margin-top: 4rem;
+      }
+
+      .footer-content {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+        margin-bottom: 2rem;
+      }
+
+      .footer-section h3 {
+        margin-bottom: 1rem;
+        color: white;
+      }
+
+      .footer-links {
+        list-style: none;
+      }
+
+      .footer-links li {
+        margin-bottom: 0.5rem;
+      }
+
+      .footer-links a {
+        color: var(--gray-300);
+        text-decoration: none;
+        transition: color 0.3s ease;
+      }
+
+      .footer-links a:hover {
+        color: white;
+      }
+
+      .footer-bottom {
+        border-top: 1px solid var(--gray-700);
+        padding-top: 2rem;
+        text-align: center;
+        color: var(--gray-400);
+      }
+
+      /* Language Content Toggle */
+      .lang-content {
+        display: none;
+      }
+
+      .lang-content.active {
+        display: block;
+      }
+
+      /* Language Grid */
+      .language-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.5rem;
+        margin: 2rem 0;
+      }
+
+      .language-card {
+        background: white;
+        padding: 1.5rem;
+        border-radius: 12px;
+        box-shadow: var(--shadow-sm);
+        border: 1px solid var(--gray-200);
+        transition: all 0.3s ease;
+      }
+
+      .language-card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-md);
+      }
+
+      .language-info {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 1rem;
+      }
+
+      .language-flag {
+        font-size: 2rem;
+      }
+
+      .language-details h4 {
+        margin: 0;
+        color: var(--gray-900);
+      }
+
+      .language-details p {
+        margin: 0;
+        color: var(--gray-600);
+        font-size: 0.875rem;
+      }
+
+      .language-example {
+        background: var(--gray-50);
+        padding: 1rem;
+        border-radius: 8px;
+        font-size: 0.875rem;
+        color: var(--gray-700);
+        border-left: 4px solid var(--primary-color);
+      }
+
+      /* Category Grid */
+      .category-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1.5rem;
+        margin: 2rem 0;
+      }
+
+      .category-card {
+        background: white;
+        padding: 1.5rem;
+        border-radius: 12px;
+        box-shadow: var(--shadow-sm);
+        border: 1px solid var(--gray-200);
+        text-align: center;
+        transition: all 0.3s ease;
+      }
+
+      .category-card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-md);
+      }
+
+      .category-icon {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+      }
+
+      .category-title {
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+        color: var(--gray-900);
+      }
+
+      .category-description {
+        color: var(--gray-600);
+        font-size: 0.875rem;
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .header h1 {
+          font-size: 2rem;
+        }
+
+        .header .subtitle {
+          font-size: 1rem;
+        }
+
+        .section-title {
+          font-size: 2rem;
+        }
+
+        .container {
+          padding: 0 1rem;
+        }
+
+        .features-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .cta-buttons {
+          flex-direction: column;
+          align-items: center;
+        }
+      }
+
+      /* Animation */
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .feature-card,
+      .language-card,
+      .category-card,
+      .installation {
+        animation: fadeInUp 0.6s ease-out;
+      }
+
+      /* Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+
+      ::-webkit-scrollbar-track {
+        background: var(--gray-100);
+      }
+
+      ::-webkit-scrollbar-thumb {
+        background: var(--gray-400);
+        border-radius: 4px;
+      }
+
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--gray-600);
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <div class="logo">
+          <img
+            src="https://github.com/shahkochaki/multi-language-lorem-with-categories/raw/main/logo.png"
+            alt="Multi-Language Lorem Generator"
+            style="width: 60px; height: 60px; border-radius: 12px"
+          />
+        </div>
+        <h1>🌍 Multi-Language Lorem Generator</h1>
+
+        <div class="lang-content english active" id="header-en">
+          <p class="subtitle">
+            Generate contextual placeholder text in 12 languages with 6
+            topic-based categories
+          </p>
+        </div>
+
+        <div class="lang-content persian" id="header-fa">
+          <p class="subtitle">
+            تولید متن جایگزین موضوعی در ۱۲ زبان با ۶ دسته‌بندی تخصصی
+          </p>
+        </div>
+
+        <div class="language-toggle">
+          <button
+            class="language-btn active"
+            onclick="switchLanguage('en')"
+            id="btn-en"
+          >
+            <i class="fas fa-globe"></i> English
+          </button>
+          <button
+            class="language-btn"
+            onclick="switchLanguage('fa')"
+            id="btn-fa"
+          >
+            <i class="fas fa-globe"></i> فارسی
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Features Section -->
+      <section class="section">
+        <div class="container">
+          <!-- English Content -->
+          <div class="lang-content english active" id="features-en">
+            <h2 class="section-title">🌟 Key Features</h2>
+            <p class="section-subtitle">
+              Everything you need for multilingual development projects
+            </p>
+
+            <div class="features-grid">
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="fas fa-globe"></i>
+                </div>
+                <h3 class="feature-title">12 World Languages</h3>
+                <p class="feature-description">
+                  Generate placeholder text in English, Persian, Arabic,
+                  Chinese, Japanese, Russian, Spanish, French, German, Italian,
+                  Portuguese, and Korean.
+                </p>
+              </div>
+
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="fas fa-tags"></i>
+                </div>
+                <h3 class="feature-title">6 Topic Categories</h3>
+                <p class="feature-description">
+                  Tourism, Medical, Technology, Business, Education, and Food -
+                  each with professionally written, contextually relevant
+                  content.
+                </p>
+              </div>
+
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="fas fa-layer-group"></i>
+                </div>
+                <h3 class="feature-title">3 Text Lengths</h3>
+                <p class="feature-description">
+                  Short (1 sentence), Medium (2-3 sentences), and Long (5+
+                  sentences) options for different use cases.
+                </p>
+              </div>
+
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="fas fa-dice"></i>
+                </div>
+                <h3 class="feature-title">Multiple Variations</h3>
+                <p class="feature-description">
+                  Each combination includes 3-4 different text variations to
+                  avoid repetitive placeholder content.
+                </p>
+              </div>
+
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="fas fa-bolt"></i>
+                </div>
+                <h3 class="feature-title">Instant Insert</h3>
+                <p class="feature-description">
+                  Text appears directly at your cursor position with keyboard
+                  shortcuts for quick access.
+                </p>
+              </div>
+
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="fas fa-code"></i>
+                </div>
+                <h3 class="feature-title">VS Code Integration</h3>
+                <p class="feature-description">
+                  Seamless integration with Visual Studio Code through command
+                  palette and customizable shortcuts.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Persian Content -->
+          <div class="lang-content persian" id="features-fa">
+            <h2 class="section-title">🌟 ویژگی‌های کلیدی</h2>
+            <p class="section-subtitle">
+              همه چیزی که برای پروژه‌های توسعه چندزبانه نیاز دارید
+            </p>
+
+            <div class="features-grid">
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="fas fa-globe"></i>
+                </div>
+                <h3 class="feature-title">۱۲ زبان جهان</h3>
+                <p class="feature-description">
+                  تولید متن جایگزین در انگلیسی، فارسی، عربی، چینی، ژاپنی، روسی،
+                  اسپانیایی، فرانسوی، آلمانی، ایتالیایی، پرتغالی و کره‌ای.
+                </p>
+              </div>
+
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="fas fa-tags"></i>
+                </div>
+                <h3 class="feature-title">۶ دسته موضوعی</h3>
+                <p class="feature-description">
+                  گردشگری، پزشکی، فناوری، تجارت، آموزش و غذا - هر کدام با محتوای
+                  حرفه‌ای و موضوعی مرتبط.
+                </p>
+              </div>
+
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="fas fa-layer-group"></i>
+                </div>
+                <h3 class="feature-title">۳ طول متن</h3>
+                <p class="feature-description">
+                  کوتاه (۱ جمله)، متوسط (۲-۳ جمله) و بلند (۵+ جمله) برای موارد
+                  استفاده مختلف.
+                </p>
+              </div>
+
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="fas fa-dice"></i>
+                </div>
+                <h3 class="feature-title">تنوع‌های متعدد</h3>
+                <p class="feature-description">
+                  هر ترکیب شامل ۳-۴ متن مختلف برای جلوگیری از تکرار محتوای
+                  جایگزین.
+                </p>
+              </div>
+
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="fas fa-bolt"></i>
+                </div>
+                <h3 class="feature-title">درج فوری</h3>
+                <p class="feature-description">
+                  متن مستقیماً در موقعیت مکان‌نما ظاهر می‌شود با میانبرهای
+                  صفحه‌کلید برای دسترسی سریع.
+                </p>
+              </div>
+
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="fas fa-code"></i>
+                </div>
+                <h3 class="feature-title">یکپارچگی VS Code</h3>
+                <p class="feature-description">
+                  یکپارچگی یکپارچه با ویژوال استودیو کد از طریق پالت فرمان و
+                  میانبرهای قابل تنظیم.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Languages Section -->
+      <section class="section" style="background: var(--gray-50)">
+        <div class="container">
+          <!-- English Content -->
+          <div class="lang-content english active" id="languages-en">
+            <h2 class="section-title">🌍 Supported Languages</h2>
+            <p class="section-subtitle">
+              Professional placeholder text in 12 major world languages
+            </p>
+
+            <div class="language-grid">
+              <div class="language-card">
+                <div class="language-info">
+                  <span class="language-flag">🇺🇸</span>
+                  <div class="language-details">
+                    <h4>English</h4>
+                    <p>Latin script</p>
+                  </div>
+                </div>
+                <div class="language-example">
+                  "Innovative software solutions powering digital
+                  transformation..."
+                </div>
+              </div>
+
+              <div class="language-card">
+                <div class="language-info">
+                  <span class="language-flag">🇮🇷</span>
+                  <div class="language-details">
+                    <h4>Persian (فارسی)</h4>
+                    <p>Persian script</p>
+                  </div>
+                </div>
+                <div class="language-example">
+                  "سفری به یاد ماندنی را با بازدید از جاذبه‌های گردشگری..."
+                </div>
+              </div>
+
+              <div class="language-card">
+                <div class="language-info">
+                  <span class="language-flag">🇸🇦</span>
+                  <div class="language-details">
+                    <h4>Arabic (العربية)</h4>
+                    <p>Arabic script</p>
+                  </div>
+                </div>
+                <div class="language-example">
+                  "حلول رعاية صحية متقدمة مع تكنولوجيا طبية حديثة..."
+                </div>
+              </div>
+
+              <div class="language-card">
+                <div class="language-info">
+                  <span class="language-flag">🇨🇳</span>
+                  <div class="language-details">
+                    <h4>Chinese (中文)</h4>
+                    <p>Chinese characters</p>
+                  </div>
+                </div>
+                <div class="language-example">
+                  "推动企业增长和卓越运营的战略咨询服务..."
+                </div>
+              </div>
+
+              <div class="language-card">
+                <div class="language-info">
+                  <span class="language-flag">🇯🇵</span>
+                  <div class="language-details">
+                    <h4>Japanese (日本語)</h4>
+                    <p>Hiragana/Katakana</p>
+                  </div>
+                </div>
+                <div class="language-example">
+                  "息をのむような景色を発見し、文化的な体験を楽しむ..."
+                </div>
+              </div>
+
+              <div class="language-card">
+                <div class="language-info">
+                  <span class="language-flag">🇷🇺</span>
+                  <div class="language-details">
+                    <h4>Russian (Русский)</h4>
+                    <p>Cyrillic script</p>
+                  </div>
+                </div>
+                <div class="language-example">
+                  "Откройте для себя захватывающие пейзажи и культурные..."
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Persian Content -->
+          <div class="lang-content persian" id="languages-fa">
+            <h2 class="section-title">🌍 زبان‌های پشتیبانی‌شده</h2>
+            <p class="section-subtitle">
+              متن جایگزین حرفه‌ای در ۱۲ زبان اصلی جهان
+            </p>
+
+            <div class="language-grid">
+              <div class="language-card">
+                <div class="language-info">
+                  <span class="language-flag">🇺🇸</span>
+                  <div class="language-details">
+                    <h4>انگلیسی</h4>
+                    <p>خط لاتین</p>
+                  </div>
+                </div>
+                <div class="language-example">
+                  "Innovative software solutions powering digital
+                  transformation..."
+                </div>
+              </div>
+
+              <div class="language-card">
+                <div class="language-info">
+                  <span class="language-flag">🇮🇷</span>
+                  <div class="language-details">
+                    <h4>فارسی</h4>
+                    <p>خط فارسی</p>
+                  </div>
+                </div>
+                <div class="language-example">
+                  "سفری به یاد ماندنی را با بازدید از جاذبه‌های گردشگری بی‌نظیر
+                  تجربه کنید..."
+                </div>
+              </div>
+
+              <div class="language-card">
+                <div class="language-info">
+                  <span class="language-flag">🇸🇦</span>
+                  <div class="language-details">
+                    <h4>عربی</h4>
+                    <p>خط عربی</p>
+                  </div>
+                </div>
+                <div class="language-example">
+                  "حلول رعاية صحية متقدمة مع تكنولوجيا طبية حديثة وأطباء
+                  خبراء..."
+                </div>
+              </div>
+
+              <div class="language-card">
+                <div class="language-info">
+                  <span class="language-flag">🇨🇳</span>
+                  <div class="language-details">
+                    <h4>چینی</h4>
+                    <p>نویسه‌های چینی</p>
+                  </div>
+                </div>
+                <div class="language-example">
+                  "推动企业增长和卓越运营的战略咨询服务。我们经验丰富的顾问..."
+                </div>
+              </div>
+
+              <div class="language-card">
+                <div class="language-info">
+                  <span class="language-flag">🇯🇵</span>
+                  <div class="language-details">
+                    <h4>ژاپنی</h4>
+                    <p>هیراگانا/کاتاکانا</p>
+                  </div>
+                </div>
+                <div class="language-example">
+                  "息をのむような景色を発見し、文化的な体験を楽しむ旅をお楽しみください..."
+                </div>
+              </div>
+
+              <div class="language-card">
+                <div class="language-info">
+                  <span class="language-flag">🇷🇺</span>
+                  <div class="language-details">
+                    <h4>روسی</h4>
+                    <p>خط سیریلیک</p>
+                  </div>
+                </div>
+                <div class="language-example">
+                  "Откройте для себя захватывающие пейзажи и культурные
+                  достопримечательности..."
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Categories Section -->
+      <section class="section">
+        <div class="container">
+          <!-- English Content -->
+          <div class="lang-content english active" id="categories-en">
+            <h2 class="section-title">📂 Topic Categories</h2>
+            <p class="section-subtitle">
+              Contextually relevant content for different industries and use
+              cases
+            </p>
+
+            <div class="category-grid">
+              <div class="category-card">
+                <div class="category-icon">🏖️</div>
+                <h3 class="category-title">Tourism</h3>
+                <p class="category-description">
+                  Travel, destinations, cultural experiences, tour packages
+                </p>
+              </div>
+
+              <div class="category-card">
+                <div class="category-icon">⚕️</div>
+                <h3 class="category-title">Medical</h3>
+                <p class="category-description">
+                  Healthcare, treatments, medical services, patient care
+                </p>
+              </div>
+
+              <div class="category-card">
+                <div class="category-icon">💻</div>
+                <h3 class="category-title">Technology</h3>
+                <p class="category-description">
+                  Software, digital transformation, IT solutions, development
+                </p>
+              </div>
+
+              <div class="category-card">
+                <div class="category-icon">💼</div>
+                <h3 class="category-title">Business</h3>
+                <p class="category-description">
+                  Consulting, strategy, corporate services, growth
+                </p>
+              </div>
+
+              <div class="category-card">
+                <div class="category-icon">📚</div>
+                <h3 class="category-title">Education</h3>
+                <p class="category-description">
+                  Learning, academic programs, schools, training
+                </p>
+              </div>
+
+              <div class="category-card">
+                <div class="category-icon">🍽️</div>
+                <h3 class="category-title">Food</h3>
+                <p class="category-description">
+                  Culinary, restaurants, gastronomy, recipes
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Persian Content -->
+          <div class="lang-content persian" id="categories-fa">
+            <h2 class="section-title">📂 دسته‌های موضوعی</h2>
+            <p class="section-subtitle">
+              محتوای موضوعی مرتبط برای صنایع و موارد استفاده مختلف
+            </p>
+
+            <div class="category-grid">
+              <div class="category-card">
+                <div class="category-icon">🏖️</div>
+                <h3 class="category-title">گردشگری</h3>
+                <p class="category-description">
+                  سفر، مقاصد، تجربه‌های فرهنگی، بسته‌های تور
+                </p>
+              </div>
+
+              <div class="category-card">
+                <div class="category-icon">⚕️</div>
+                <h3 class="category-title">پزشکی</h3>
+                <p class="category-description">
+                  مراقبت بهداشتی، درمان‌ها، خدمات پزشکی، مراقبت بیمار
+                </p>
+              </div>
+
+              <div class="category-card">
+                <div class="category-icon">💻</div>
+                <h3 class="category-title">فناوری</h3>
+                <p class="category-description">
+                  نرم‌افزار، تحول دیجیتال، راه‌حل‌های IT، توسعه
+                </p>
+              </div>
+
+              <div class="category-card">
+                <div class="category-icon">💼</div>
+                <h3 class="category-title">تجارت</h3>
+                <p class="category-description">
+                  مشاوره، استراتژی، خدمات شرکتی، رشد
+                </p>
+              </div>
+
+              <div class="category-card">
+                <div class="category-icon">📚</div>
+                <h3 class="category-title">آموزش</h3>
+                <p class="category-description">
+                  یادگیری، برنامه‌های تحصیلی، مدارس، آموزش
+                </p>
+              </div>
+
+              <div class="category-card">
+                <div class="category-icon">🍽️</div>
+                <h3 class="category-title">غذا</h3>
+                <p class="category-description">
+                  آشپزی، رستوران‌ها، طعم‌شناسی، دستور پخت
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats Section -->
+      <section class="section" style="background: var(--gray-50)">
+        <div class="container">
+          <div class="stats">
+            <div class="stat-card">
+              <div class="stat-number">12</div>
+              <div class="stat-label lang-content english active">
+                World Languages
+              </div>
+              <div class="stat-label lang-content persian">زبان جهان</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">6</div>
+              <div class="stat-label lang-content english active">
+                Topic Categories
+              </div>
+              <div class="stat-label lang-content persian">دسته موضوعی</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">216+</div>
+              <div class="stat-label lang-content english active">
+                Combinations
+              </div>
+              <div class="stat-label lang-content persian">ترکیب</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">1.1.0</div>
+              <div class="stat-label lang-content english active">
+                Latest Version
+              </div>
+              <div class="stat-label lang-content persian">آخرین نسخه</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Installation Section -->
+      <section class="section">
+        <div class="container">
+          <div class="installation">
+            <!-- English Content -->
+            <div class="lang-content english active" id="installation-en">
+              <h2 class="section-title">📦 Easy Installation</h2>
+              <p class="section-subtitle">
+                Get started with Multi-Language Lorem Generator in just a few
+                clicks
+              </p>
+
+              <div class="install-steps">
+                <div class="install-step">
+                  <div class="step-number">1</div>
+                  <h3 class="step-title">Open VS Code</h3>
+                  <p class="step-description">
+                    Launch Visual Studio Code on your system
+                  </p>
+                </div>
+                <div class="install-step">
+                  <div class="step-number">2</div>
+                  <h3 class="step-title">Extension Marketplace</h3>
+                  <p class="step-description">
+                    Navigate to the Extensions tab (Ctrl+Shift+X)
+                  </p>
+                </div>
+                <div class="install-step">
+                  <div class="step-number">3</div>
+                  <h3 class="step-title">Search & Install</h3>
+                  <p class="step-description">
+                    Search for "Multi-Language Lorem" and click Install
+                  </p>
+                </div>
+                <div class="install-step">
+                  <div class="step-number">4</div>
+                  <h3 class="step-title">Start Using</h3>
+                  <p class="step-description">
+                    Press Ctrl+Shift+P and type "Lorem" to start
+                  </p>
+                </div>
+              </div>
+
+              <div class="cta-buttons">
+                <a
+                  href="https://github.com/shahkochaki/multi-language-lorem-with-categories"
+                  class="btn btn-primary"
+                  target="_blank"
+                >
+                  <i class="fab fa-github"></i> View on GitHub
+                </a>
+                <a
+                  href="https://github.com/shahkochaki/multi-language-lorem-with-categories/releases"
+                  class="btn btn-secondary"
+                  target="_blank"
+                >
+                  <i class="fas fa-download"></i> Download Extension
+                </a>
+              </div>
+            </div>
+
+            <!-- Persian Content -->
+            <div class="lang-content persian" id="installation-fa">
+              <h2 class="section-title">📦 نصب آسان</h2>
+              <p class="section-subtitle">
+                با Multi-Language Lorem Generator در چند کلیک شروع کنید
+              </p>
+
+              <div class="install-steps">
+                <div class="install-step">
+                  <div class="step-number">۱</div>
+                  <h3 class="step-title">باز کردن VS Code</h3>
+                  <p class="step-description">
+                    ویژوال استودیو کد را در سیستم خود اجرا کنید
+                  </p>
+                </div>
+                <div class="install-step">
+                  <div class="step-number">۲</div>
+                  <h3 class="step-title">مارکت‌پلیس افزونه‌ها</h3>
+                  <p class="step-description">
+                    به تب Extensions بروید (Ctrl+Shift+X)
+                  </p>
+                </div>
+                <div class="install-step">
+                  <div class="step-number">۳</div>
+                  <h3 class="step-title">جستجو و نصب</h3>
+                  <p class="step-description">
+                    "Multi-Language Lorem" را جستجو کنید و Install کلیک کنید
+                  </p>
+                </div>
+                <div class="install-step">
+                  <div class="step-number">۴</div>
+                  <h3 class="step-title">شروع استفاده</h3>
+                  <p class="step-description">
+                    Ctrl+Shift+P فشار دهید و "Lorem" تایپ کنید
+                  </p>
+                </div>
+              </div>
+
+              <div class="cta-buttons">
+                <a
+                  href="https://github.com/shahkochaki/multi-language-lorem-with-categories"
+                  class="btn btn-primary"
+                  target="_blank"
+                >
+                  <i class="fab fa-github"></i> مشاهده در GitHub
+                </a>
+                <a
+                  href="https://github.com/shahkochaki/multi-language-lorem-with-categories/releases"
+                  class="btn btn-secondary"
+                  target="_blank"
+                >
+                  <i class="fas fa-download"></i> دانلود افزونه
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <!-- English Footer -->
+          <div class="footer-section lang-content english active">
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 1rem;
+                margin-bottom: 1rem;
+              "
+            >
+              <img
+                src="https://raw.githubusercontent.com/shahkochaki/multi-language-lorem-with-categories/main/src/logo.png"
+                alt="Multi-Language Lorem Generator"
+                style="width: 40px; height: 40px; border-radius: 8px"
+              />
+              <h3 style="margin: 0">Multi-Language Lorem Generator</h3>
+            </div>
+            <p>
+              Professional lorem ipsum generator for VS Code with support for 12
+              languages and topic-specific content. Generate contextually
+              relevant placeholder text for realistic development mockups.
+            </p>
+          </div>
+
+          <!-- Persian Footer -->
+          <div class="footer-section lang-content persian">
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 1rem;
+                margin-bottom: 1rem;
+              "
+            >
+              <img
+                src="https://raw.githubusercontent.com/shahkochaki/multi-language-lorem-with-categories/main/src/logo.png"
+                alt="Multi-Language Lorem Generator"
+                style="width: 40px; height: 40px; border-radius: 8px"
+              />
+              <h3 style="margin: 0">Multi-Language Lorem Generator</h3>
+            </div>
+            <p>
+              تولیدکننده حرفه‌ای lorem ipsum برای VS Code با پشتیبانی از ۱۲ زبان
+              و محتوای موضوعی. تولید متن جایگزین موضوعی مرتبط برای ماکت‌های
+              توسعه واقع‌گرایانه.
+            </p>
+          </div>
+
+          <div class="footer-section">
+            <h3 class="lang-content english active">Quick Links</h3>
+            <h3 class="lang-content persian">پیوندهای سریع</h3>
+            <ul class="footer-links">
+              <li>
+                <a
+                  href="https://github.com/shahkochaki/multi-language-lorem-with-categories"
+                  target="_blank"
+                >
+                  <span class="lang-content english active"
+                    >GitHub Repository</span
+                  >
+                  <span class="lang-content persian">مخزن GitHub</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/shahkochaki/multi-language-lorem-with-categories/releases"
+                  target="_blank"
+                >
+                  <span class="lang-content english active">Download</span>
+                  <span class="lang-content persian">دانلود</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/shahkochaki/multi-language-lorem-with-categories/issues"
+                  target="_blank"
+                >
+                  <span class="lang-content english active">Report Issues</span>
+                  <span class="lang-content persian">گزارش مشکل</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/shahkochaki/multi-language-lorem-with-categories/blob/main/CHANGELOG.md"
+                  target="_blank"
+                >
+                  <span class="lang-content english active">Changelog</span>
+                  <span class="lang-content persian">تغییرات</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h3 class="lang-content english active">Features</h3>
+            <h3 class="lang-content persian">ویژگی‌ها</h3>
+            <ul class="footer-links">
+              <li>
+                <span class="lang-content english active">12 Languages</span
+                ><span class="lang-content persian">۱۲ زبان</span>
+              </li>
+              <li>
+                <span class="lang-content english active">6 Categories</span
+                ><span class="lang-content persian">۶ دسته</span>
+              </li>
+              <li>
+                <span class="lang-content english active">3 Text Lengths</span
+                ><span class="lang-content persian">۳ طول متن</span>
+              </li>
+              <li>
+                <span class="lang-content english active"
+                  >Multiple Variations</span
+                ><span class="lang-content persian">تنوع‌های متعدد</span>
+              </li>
+              <li>
+                <span class="lang-content english active"
+                  >VS Code Integration</span
+                ><span class="lang-content persian">یکپارچگی VS Code</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h3 class="lang-content english active">Developer</h3>
+            <h3 class="lang-content persian">توسعه‌دهنده</h3>
+            <ul class="footer-links">
+              <li>
+                <a href="mailto:shahkochaki@hotmail.com">
+                  <i class="fas fa-envelope"></i>
+                  <span class="lang-content english active">Contact</span>
+                  <span class="lang-content persian">تماس</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/shahkochaki" target="_blank">
+                  <i class="fab fa-github"></i> GitHub Profile
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/shahkochaki"
+                  target="_blank"
+                >
+                  <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="lang-content english active">
+            © 2025 Ali Shahkochaki. Made with ❤️ for the global development
+            community.
+          </p>
+          <p class="lang-content persian">
+            © ۱۴۰۴ با ❤️ برای جامعه جهانی توسعه‌دهندگان ساخته شده.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+      function switchLanguage(lang) {
+        // Hide all language content
+        document.querySelectorAll(".lang-content").forEach((element) => {
+          element.classList.remove("active");
+        });
+
+        // Show selected language content
+        if (lang === "en") {
+          document
+            .querySelectorAll(".lang-content.english")
+            .forEach((element) => {
+              element.classList.add("active");
+            });
+          document.documentElement.setAttribute("lang", "en");
+          document.documentElement.setAttribute("dir", "ltr");
+        } else {
+          document
+            .querySelectorAll(".lang-content.persian")
+            .forEach((element) => {
+              element.classList.add("active");
+            });
+          document.documentElement.setAttribute("lang", "fa");
+          document.documentElement.setAttribute("dir", "rtl");
+        }
+
+        // Update button states
+        document.querySelectorAll(".language-btn").forEach((btn) => {
+          btn.classList.remove("active");
+        });
+        document.getElementById(`btn-${lang}`).classList.add("active");
+
+        // Save preference
+        localStorage.setItem("preferred-language", lang);
+      }
+
+      // Load saved language preference
+      document.addEventListener("DOMContentLoaded", function () {
+        const savedLang = localStorage.getItem("preferred-language") || "en";
+        switchLanguage(savedLang);
+
+        // Add smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+          anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute("href"));
+            if (target) {
+              target.scrollIntoView({
+                behavior: "smooth",
+                block: "start",
+              });
+            }
+          });
+        });
+
+        // Add intersection observer for animations
+        const observerOptions = {
+          threshold: 0.1,
+          rootMargin: "0px 0px -50px 0px",
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.style.opacity = "1";
+              entry.target.style.transform = "translateY(0)";
+            }
+          });
+        }, observerOptions);
+
+        // Observe feature cards and other elements
+        document
+          .querySelectorAll(
+            ".feature-card, .language-card, .category-card, .stat-card"
+          )
+          .forEach((card) => {
+            card.style.opacity = "0";
+            card.style.transform = "translateY(30px)";
+            card.style.transition = "opacity 0.6s ease, transform 0.6s ease";
+            observer.observe(card);
+          });
+      });
+
+      // Add parallax effect to header
+      window.addEventListener("scroll", () => {
+        const scrolled = window.pageYOffset;
+        const header = document.querySelector(".header");
+        if (header) {
+          header.style.transform = `translateY(${scrolled * 0.5}px)`;
+        }
+      });
+
+      // Add floating animation to logo
+      function animateLogo() {
+        const logo = document.querySelector(".logo");
+        if (logo) {
+          logo.style.animation = "float 3s ease-in-out infinite";
+        }
+      }
+
+      // Add CSS for floating animation
+      const style = document.createElement("style");
+      style.textContent = `
+            @keyframes float {
+                0%, 100% { transform: translateY(0px); }
+                50% { transform: translateY(-10px); }
+            }
+        `;
+      document.head.appendChild(style);
+
+      // Start logo animation
+      setTimeout(animateLogo, 1000);
+    </script>
+  </body>
+</html>
