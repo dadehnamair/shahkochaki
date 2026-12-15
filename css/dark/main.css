@@ -25,17 +25,7 @@
 ------------------------------------------------------------ */
 
 
-/* Google fonts */
-
-@import url('https://fonts.googleapis.com/css?family=Poppins:200,200i,300,300i,400,400i,500,500i,600,600i,700,700i');
-
-/* Linear Icons Font */
-
-@import url('../fonts/linear-icons-font/style.css');
-
-/* FontAwesome Free Icons Font */
-
-@import url('../fonts/fontawesome-free-5.12.1-web/css/all.min.css');
+/* Fonts (Poppins, Linear Icons, FontAwesome) are linked from the page <head> to avoid @import chains. */
 
 /* ------------------------------------------------------------
 2. General Styles
@@ -487,6 +477,7 @@ input[type="submit"]:focus {
     z-index: -1;
 }
 
+.header-titles h1,
 .header-titles h2 {
     font-size: 36px;
     font-weight: 600;
@@ -2495,6 +2486,7 @@ blockquote {
         overflow: auto !important;
     }
 
+    .header-titles h1,
     .header-titles h2 {
         font-size: 30px;
         margin-bottom: 10px;

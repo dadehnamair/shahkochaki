@@ -1,0 +1,39 @@
+/* پشتیبانی RTL برای فارسی و عربی */
+body.rtl, body.rtl h1, body.rtl h2, body.rtl h3, body.rtl h4, body.rtl h5, body.rtl p, body.rtl li,
+body.rtl input, body.rtl textarea, body.rtl label, body.rtl a {
+  font-family: Vazirmatn, Tahoma, 'Poppins', sans-serif;
+}
+body.rtl { direction: rtl; text-align: right; }
+body.rtl .title-block, body.rtl .header-titles, body.rtl .header-buttons, body.rtl .copyrights,
+body.rtl .block-title, body.rtl .page-title { text-align: center; }
+body.rtl .page-title h2, body.rtl .block-title h3 { text-align: right; }
+body.rtl .info-list li .title { float: right; }
+body.rtl .info-list li .value { float: left; text-align: left; }
+body.rtl .main-menu li a { text-align: right; }
+body.rtl .knowledges li { float: right; }
+body.rtl .skill h4 { float: right; }
+body.rtl .skill-value { float: left; }
+body.rtl .skills-second-style .skill-container .skill-percentage { float: right; }
+body.rtl .contact-form .form-group label { right: 0; left: auto; }
+/* شماره و ایمیل همیشه چپ‌به‌راست */
+body.rtl .value[dir="ltr"], body.rtl h4[dir="ltr"] { direction: ltr; unicode-bidi: embed; }
+
+/* جلوگیری از اسکرول افقی ناشی از پس‌زمینه‌ی -28px */
+html[dir="rtl"], body.rtl { overflow-x: hidden; }
+
+/* تایم‌لاین سوابق کاری */
+body.rtl .timeline-second-style .divider { left: auto; right: 30%; }
+body.rtl .timeline-second-style .divider:before { margin-left: 0; margin-right: -8px; }
+body.rtl .timeline-second-style .divider:after { margin-left: 0; margin-right: -4px; }
+body.rtl .timeline-second-style .left-part { padding-right: 0; padding-left: 25px; text-align: left; }
+body.rtl .timeline-second-style .right-part { padding-left: 15px; padding-right: 25px; }
+
+/* نام پروژه‌های لاتین */
+body.rtl .portfolio-grid .name { direction: ltr; text-align: right; }
+
+/* پس‌زمینه‌ی متحرک در RTL بیرون‌زدگی منفی نداشته باشد */
+body.rtl .lm-animated-bg { top: 0; left: 0; right: 0; bottom: 0; }
+
+/* Owl Carousel جهت LTR می‌خواهد؛ محتوای داخل آن RTL می‌ماند */
+body.rtl .owl-carousel { direction: ltr; }
+body.rtl .owl-carousel .owl-item { direction: rtl; }

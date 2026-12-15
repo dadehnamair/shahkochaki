@@ -1,0 +1,6 @@
+/* افزوده‌های سایت: تعویض زبان، عنوان‌های بلند */
+.lang-switcher { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 12px; padding: 0 20px 12px; font-size: 12px; }
+.lang-switcher a { color: #999; text-decoration: none; }
+.lang-switcher a:hover, .lang-switcher a.active { color: #f58545; }
+.copyrights a { color: inherit; text-decoration: underline; margin-inline-start: 6px; }
+.portfolio-grid .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

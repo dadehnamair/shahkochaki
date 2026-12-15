@@ -1,0 +1,985 @@
+{
+ "settings": {
+  "default_lang": "en",
+  "site_url": "https://shahkochaki.ir",
+  "cv_url": "/Resume.pdf",
+  "copyright_from": "2010"
+ },
+ "profile": {
+  "name": {
+   "en": "Ali Shahkochaki",
+   "fa": "علی شاه‌کوچکی",
+   "ar": "علي شاه‌كوچكي",
+   "tr": "Ali Shahkochaki"
+  },
+  "headline": {
+   "en": "Senior Full-Stack Developer & VSCode Extension Creator",
+   "fa": "توسعه‌دهنده ارشد فول‌استک و سازنده افزونه VSCode",
+   "ar": "مطوّر Full-Stack أول ومنشئ إضافات VSCode",
+   "tr": "Kıdemli Full-Stack Geliştirici ve VSCode Eklenti Geliştiricisi"
+  },
+  "home_title": {
+   "en": "Alish",
+   "fa": "Alish",
+   "ar": "Alish",
+   "tr": "Alish"
+  },
+  "meta_title": {
+   "en": "Ali Shahkochaki | Full-Stack & VSCode Extension Developer",
+   "fa": "علی شاه‌کوچکی | توسعه‌دهنده فول‌استک و افزونه VSCode",
+   "ar": "علي شاه‌كوچكي | مطوّر Full-Stack وإضافات VSCode",
+   "tr": "Ali Shahkochaki | Full-Stack ve VSCode Eklenti Geliştirici"
+  },
+  "meta_description": {
+   "en": "Ali Shahkochaki is a senior full-stack developer with 12+ years in Laravel, React and Solidity, and the creator of VSCode Persian Copilot. See his portfolio and resume.",
+   "fa": "علی شاه‌کوچکی، توسعه‌دهنده ارشد فول‌استک با بیش از ۱۲ سال تجربه در Laravel، React و Solidity و سازنده افزونه VSCode Persian Copilot. نمونه‌کارها و رزومه را ببینید.",
+   "ar": "علي شاه‌كوچكي مطوّر Full-Stack أول بخبرة تزيد على 12 عامًا في Laravel وReact وSolidity ومبتكر إضافة VSCode Persian Copilot. تصفّح الأعمال والسيرة الذاتية.",
+   "tr": "Ali Shahkochaki: Laravel, React ve Solidity'de 12+ yıl deneyimli kıdemli full-stack geliştirici, VSCode Persian Copilot'un yaratıcısı. Portfolyo ve özgeçmiş."
+  },
+  "meta_keywords": {
+   "en": "web developer, VSCode Extensions, TypeScript, Blockchain Developer, Solidity, ETH, vcard, resume, CV, portfolio, Senior Full-Stack Developer, React, Laravel, Blockchain, VSCode Persian Copilot",
+   "fa": "web developer, VSCode Extensions, TypeScript, Blockchain Developer, Solidity, ETH, vcard, resume, CV, portfolio, Senior Full-Stack Developer, React, Laravel, Blockchain, VSCode Persian Copilot",
+   "ar": "web developer, VSCode Extensions, TypeScript, Blockchain Developer, Solidity, ETH, vcard, resume, CV, portfolio, Senior Full-Stack Developer, React, Laravel, Blockchain, VSCode Persian Copilot",
+   "tr": "web developer, VSCode Extensions, TypeScript, Blockchain Developer, Solidity, ETH, vcard, resume, CV, portfolio, Senior Full-Stack Developer, React, Laravel, Blockchain, VSCode Persian Copilot"
+  },
+  "age": "28",
+  "residence": {
+   "en": "Isfahan, IR",
+   "fa": "اصفهان، ایران",
+   "ar": "أصفهان، إيران",
+   "tr": "İsfahan, İran"
+  },
+  "city": {
+   "en": "Isfahan",
+   "fa": "اصفهان",
+   "ar": "أصفهان",
+   "tr": "İsfahan"
+  },
+  "phone": "+98 912 004 8556",
+  "email": "ali [dot] shahkochaki7 [at] gmail [dot] com",
+  "email2": "info [at] shahkochaki [dot] ir",
+  "photo_header": "img/main_photo1.jpg",
+  "photo_about": "img/main_photo.jpg",
+  "logo": "img/logo.png"
+ },
+ "social": [
+  {
+   "icon": "fab fa-linkedin-in",
+   "url": "https://linkedin.com/in/shahkochaki"
+  },
+  {
+   "icon": "fab fa-facebook-f",
+   "url": "https://facebook.com/ali.shahkochaki"
+  },
+  {
+   "icon": "fab fa-twitter",
+   "url": "https://twitter.com/alishahkochaki"
+  },
+  {
+   "icon": "fab fa-instagram",
+   "url": "https://instagram.com/mrshahkochaki"
+  },
+  {
+   "icon": "fab fa-telegram",
+   "url": "https://t.me/shahkochaki"
+  }
+ ],
+ "subtitles": [
+  {
+   "text": {
+    "en": "Blockchain And Web Designing",
+    "fa": "بلاک‌چین و طراحی وب",
+    "ar": "البلوكشين وتصميم الويب",
+    "tr": "Blockchain ve Web Tasarımı"
+   }
+  },
+  {
+   "text": {
+    "en": "Fullstack developing",
+    "fa": "توسعه فول‌استک",
+    "ar": "تطوير Full-Stack",
+    "tr": "Full-Stack Geliştirme"
+   }
+  },
+  {
+   "text": {
+    "en": "VSCode Extension developing",
+    "fa": "توسعه افزونه VSCode",
+    "ar": "تطوير إضافات VSCode",
+    "tr": "VSCode Eklentisi Geliştirme"
+   }
+  },
+  {
+   "text": {
+    "en": "Laravel developing",
+    "fa": "توسعه با لاراول",
+    "ar": "التطوير بـ Laravel",
+    "tr": "Laravel Geliştirme"
+   }
+  },
+  {
+   "text": {
+    "en": "React developing",
+    "fa": "توسعه با ری‌اکت",
+    "ar": "التطوير بـ React",
+    "tr": "React Geliştirme"
+   }
+  },
+  {
+   "text": {
+    "en": "Solidity developing",
+    "fa": "توسعه با سالیدیتی",
+    "ar": "التطوير بـ Solidity",
+    "tr": "Solidity Geliştirme"
+   }
+  },
+  {
+   "text": {
+    "en": "VueJs developing",
+    "fa": "توسعه با ویو",
+    "ar": "التطوير بـ VueJS",
+    "tr": "VueJS Geliştirme"
+   }
+  },
+  {
+   "text": {
+    "en": "PHP developing",
+    "fa": "توسعه با PHP",
+    "ar": "التطوير بـ PHP",
+    "tr": "PHP Geliştirme"
+   }
+  },
+  {
+   "text": {
+    "en": "Laravel developer",
+    "fa": "توسعه‌دهنده لاراول",
+    "ar": "مطوّر Laravel",
+    "tr": "Laravel Geliştiricisi"
+   }
+  }
+ ],
+ "about": {
+  "en": "Eager to gain experience\nIdea maker\nRegular\nSenior Full-Stack Developer with 12+ years of experience building and maintaining high-traffic web applications, APIs, and VSCode extensions using Laravel, React, VueJS, TypeScript, and Solidity.\nCreator of VSCode Persian Copilot with 1000+ downloads and advanced features including CheatSheets management, JWT authentication, and cloud synchronization.\nProven track record of success in delivering high-quality software on time and within budget.\nPassionate about building innovative and user-friendly products.\nStrong advocate for clean code, best practices, and continuous learning.",
+  "fa": "مشتاق تجربه‌اندوزی\nخلاق ایده‌ها\nتوسعه‌دهنده ارشد فول‌استک با بیش از ۱۲ سال تجربه در ساخت و نگهداری اپلیکیشن‌های وب پرترافیک، API و افزونه‌های VSCode با Laravel، React، VueJS، TypeScript و Solidity.\nسازنده افزونه VSCode Persian Copilot با بیش از ۱۰۰۰ دانلود و قابلیت‌های پیشرفته مانند مدیریت CheatSheet، احراز هویت JWT و همگام‌سازی ابری.\nسابقه ثابت‌شده در تحویل نرم‌افزار باکیفیت، به‌موقع و در چارچوب بودجه.\nعلاقه‌مند به ساخت محصولات نوآورانه و کاربرپسند.\nمدافع جدی کد تمیز، بهترین شیوه‌ها و یادگیری مستمر.",
+  "ar": "متحمس لاكتساب الخبرة\nصانع أفكار\nمطوّر Full-Stack أول بخبرة تتجاوز 12 عامًا في بناء وصيانة تطبيقات الويب عالية الزيارات وواجهات API وإضافات VSCode باستخدام Laravel وReact وVueJS وTypeScript وSolidity.\nمبتكر إضافة VSCode Persian Copilot بأكثر من 1000 تنزيل وميزات متقدمة تشمل إدارة CheatSheets ومصادقة JWT والمزامنة السحابية.\nسجل حافل في تسليم برمجيات عالية الجودة في الوقت المحدد وضمن الميزانية.\nشغوف ببناء منتجات مبتكرة وسهلة الاستخدام.\nمدافع قوي عن الشيفرة النظيفة وأفضل الممارسات والتعلم المستمر.",
+  "tr": "Deneyim kazanmaya hevesli\nFikir üreticisi\nLaravel, React, VueJS, TypeScript ve Solidity kullanarak yüksek trafikli web uygulamaları, API'ler ve VSCode eklentileri geliştirme ve sürdürme konusunda 12+ yıllık deneyime sahip Kıdemli Full-Stack Geliştirici.\n1000+ indirmeye sahip VSCode Persian Copilot'un yaratıcısı; CheatSheets yönetimi, JWT kimlik doğrulama ve bulut senkronizasyonu gibi gelişmiş özellikler sunuyor.\nYüksek kaliteli yazılımı zamanında ve bütçe dahilinde teslim etme konusunda kanıtlanmış başarı geçmişi.\nYenilikçi ve kullanıcı dostu ürünler geliştirmeye tutkulu.\nTemiz kod, en iyi uygulamalar ve sürekli öğrenmenin güçlü savunucusu."
+ },
+ "services": [
+  {
+   "icon": "fab fa-ethereum",
+   "title": {
+    "en": "Blockchain Developing",
+    "fa": "توسعه بلاک‌چین",
+    "ar": "تطوير البلوكشين",
+    "tr": "Blockchain Geliştirme"
+   }
+  },
+  {
+   "icon": "fab fa-internet-explorer",
+   "title": {
+    "en": "Web Developing",
+    "fa": "توسعه وب",
+    "ar": "تطوير الويب",
+    "tr": "Web Geliştirme"
+   }
+  },
+  {
+   "icon": "fas fa-code",
+   "title": {
+    "en": "VSCode Extensions",
+    "fa": "افزونه‌های VSCode",
+    "ar": "إضافات VSCode",
+    "tr": "VSCode Eklentileri"
+   }
+  },
+  {
+   "icon": "lnr lnr-laptop-phone",
+   "title": {
+    "en": "UI Design",
+    "fa": "طراحی رابط کاربری",
+    "ar": "تصميم واجهات المستخدم",
+    "tr": "Arayüz Tasarımı"
+   }
+  }
+ ],
+ "clients": [
+  {
+   "name": "Live Design",
+   "url": "https://livedes.com",
+   "logo": "img/clients/client-14.png"
+  },
+  {
+   "name": "Air Plus",
+   "url": "https://airplus.app",
+   "logo": "img/clients/client-10.png"
+  },
+  {
+   "name": "Mehromah Aseman",
+   "url": "https://mehromah24.com",
+   "logo": "img/clients/client-11.png"
+  },
+  {
+   "name": "IRNoti",
+   "url": "https://irnoti.com",
+   "logo": "img/clients/client-13.png"
+  },
+  {
+   "name": "Mehr eghtesad Bank",
+   "url": "https://www.banksepah.ir",
+   "logo": "img/clients/client-1.png"
+  },
+  {
+   "name": "Savosh",
+   "url": "https://savosh.com",
+   "logo": "img/clients/client-8.png"
+  },
+  {
+   "name": "Esfahan Steel",
+   "url": "https://www.esfahansteel.ir",
+   "logo": "img/clients/client-9.png"
+  },
+  {
+   "name": "Dadehnama Co.",
+   "url": "https://dadehnamaco.ir",
+   "logo": "img/clients/client-12.png"
+  },
+  {
+   "name": "ExPon Company",
+   "url": "https://smspon.ir",
+   "logo": "img/clients/client-2.png"
+  },
+  {
+   "name": "ExPon COmpany",
+   "url": "https://expon.io",
+   "logo": "img/clients/client-3.png"
+  },
+  {
+   "name": "SHAMSGmBH",
+   "url": "http://shamsgmbh.de",
+   "logo": "img/clients/client-4.png"
+  },
+  {
+   "name": "Smart Dezh",
+   "url": "https://smartdezh.com",
+   "logo": "img/clients/client-5.png"
+  },
+  {
+   "name": "Sepehr System",
+   "url": "https://sepehrsystems.ir",
+   "logo": "img/clients/client-6.png"
+  },
+  {
+   "name": "Ocean Hub",
+   "url": "http://oceanhubintl.no",
+   "logo": "img/clients/client-7.png"
+  }
+ ],
+ "stats": [
+  {
+   "icon": "lnr lnr-heart",
+   "label": {
+    "en": "Happy Clients",
+    "fa": "مشتریان راضی",
+    "ar": "عملاء سعداء",
+    "tr": "Mutlu Müşteriler"
+   },
+   "value": "90+"
+  },
+  {
+   "icon": "lnr lnr-clock",
+   "label": {
+    "en": "Working Hours",
+    "fa": "ساعات کار",
+    "ar": "ساعات العمل",
+    "tr": "Çalışma Saatleri"
+   },
+   "value": "30K+"
+  },
+  {
+   "icon": "lnr lnr-code",
+   "label": {
+    "en": "Code Lines",
+    "fa": "خطوط کد",
+    "ar": "أسطر الكود",
+    "tr": "Kod Satırı"
+   },
+   "value": "1M+"
+  }
+ ],
+ "summary": {
+  "en": "Software Development professional with 12+ years experience programming in Laravel, VueJS, TypeScript, and VSCode Extension Development.\nBlockchain Development professional with 2+ years experience programming in Solidity, React.\nCreator of VSCode Persian Copilot extension with advanced CheatSheets management system and 1000+ downloads.\nHighly skilled in wireless and cable networks and also photoshop profession.",
+  "fa": "متخصص توسعه نرم‌افزار با بیش از ۱۲ سال تجربه برنامه‌نویسی در Laravel، VueJS، TypeScript و توسعه افزونه VSCode.\nمتخصص توسعه بلاک‌چین با بیش از ۲ سال تجربه برنامه‌نویسی در Solidity و React.\nسازنده افزونه VSCode Persian Copilot با سیستم پیشرفته مدیریت CheatSheet و بیش از ۱۰۰۰ دانلود.\nمسلط به شبکه‌های بی‌سیم و کابلی و همچنین فتوشاپ.",
+  "ar": "متخصص في تطوير البرمجيات بخبرة تتجاوز 12 عامًا في البرمجة بـ Laravel وVueJS وTypeScript وتطوير إضافات VSCode.\nمتخصص في تطوير البلوكشين بخبرة تتجاوز عامين في البرمجة بـ Solidity وReact.\nمبتكر إضافة VSCode Persian Copilot بنظام متقدم لإدارة CheatSheets وأكثر من 1000 تنزيل.\nماهر في الشبكات اللاسلكية والسلكية وكذلك في برنامج فوتوشوب.",
+  "tr": "Laravel, VueJS, TypeScript ve VSCode eklenti geliştirmede 12+ yıllık programlama deneyimine sahip yazılım geliştirme uzmanı.\nSolidity ve React ile 2+ yıllık deneyime sahip blockchain geliştirme uzmanı.\nGelişmiş CheatSheets yönetim sistemi ve 1000+ indirmeyle VSCode Persian Copilot eklentisinin yaratıcısı.\nKablosuz ve kablolu ağlarda ve ayrıca Photoshop'ta yüksek beceriye sahip."
+ },
+ "experience": [
+  {
+   "period": {
+    "en": "2016 - Current",
+    "fa": "2016 - Current",
+    "ar": "2016 - Current",
+    "tr": "2016 - Current"
+   },
+   "company": {
+    "en": "Google",
+    "fa": "Google",
+    "ar": "Google",
+    "tr": "Google"
+   },
+   "title": {
+    "en": "Lead Ui/Ux Designer",
+    "fa": "Lead Ui/Ux Designer",
+    "ar": "Lead Ui/Ux Designer",
+    "tr": "Lead Ui/Ux Designer"
+   },
+   "text": {
+    "en": "Praesent dignissim sollicitudin justo, sed elementum quam lacinia quis. Phasellus eleifend tristique posuere. Sed vitae dui nec magna.",
+    "fa": "Praesent dignissim sollicitudin justo, sed elementum quam lacinia quis. Phasellus eleifend tristique posuere. Sed vitae dui nec magna.",
+    "ar": "Praesent dignissim sollicitudin justo, sed elementum quam lacinia quis. Phasellus eleifend tristique posuere. Sed vitae dui nec magna.",
+    "tr": "Praesent dignissim sollicitudin justo, sed elementum quam lacinia quis. Phasellus eleifend tristique posuere. Sed vitae dui nec magna."
+   }
+  },
+  {
+   "period": {
+    "en": "2013 - 2016",
+    "fa": "2013 - 2016",
+    "ar": "2013 - 2016",
+    "tr": "2013 - 2016"
+   },
+   "company": {
+    "en": "Adobe",
+    "fa": "Adobe",
+    "ar": "Adobe",
+    "tr": "Adobe"
+   },
+   "title": {
+    "en": "Senior Ui/Ux Designer",
+    "fa": "Senior Ui/Ux Designer",
+    "ar": "Senior Ui/Ux Designer",
+    "tr": "Senior Ui/Ux Designer"
+   },
+   "text": {
+    "en": "Maecenas tempus faucibus rutrum. Duis eu aliquam urna. Proin vitae nulla tristique, ornare felis id, congue libero. Nam volutpat euismod quam.",
+    "fa": "Maecenas tempus faucibus rutrum. Duis eu aliquam urna. Proin vitae nulla tristique, ornare felis id, congue libero. Nam volutpat euismod quam.",
+    "ar": "Maecenas tempus faucibus rutrum. Duis eu aliquam urna. Proin vitae nulla tristique, ornare felis id, congue libero. Nam volutpat euismod quam.",
+    "tr": "Maecenas tempus faucibus rutrum. Duis eu aliquam urna. Proin vitae nulla tristique, ornare felis id, congue libero. Nam volutpat euismod quam."
+   }
+  },
+  {
+   "period": {
+    "en": "2011 - 2013",
+    "fa": "2011 - 2013",
+    "ar": "2011 - 2013",
+    "tr": "2011 - 2013"
+   },
+   "company": {
+    "en": "Google",
+    "fa": "Google",
+    "ar": "Google",
+    "tr": "Google"
+   },
+   "title": {
+    "en": "Junior Ui/Ux Designer",
+    "fa": "Junior Ui/Ux Designer",
+    "ar": "Junior Ui/Ux Designer",
+    "tr": "Junior Ui/Ux Designer"
+   },
+   "text": {
+    "en": "Duis mollis nunc quis quam viverra venenatis. Nulla nulla arcu, congue vitae nunc ac, sodales ultricies diam. Nullam justo leo, tincidunt sit amet.",
+    "fa": "Duis mollis nunc quis quam viverra venenatis. Nulla nulla arcu, congue vitae nunc ac, sodales ultricies diam. Nullam justo leo, tincidunt sit amet.",
+    "ar": "Duis mollis nunc quis quam viverra venenatis. Nulla nulla arcu, congue vitae nunc ac, sodales ultricies diam. Nullam justo leo, tincidunt sit amet.",
+    "tr": "Duis mollis nunc quis quam viverra venenatis. Nulla nulla arcu, congue vitae nunc ac, sodales ultricies diam. Nullam justo leo, tincidunt sit amet."
+   }
+  }
+ ],
+ "skills_design": [
+  {
+   "name": {
+    "en": "Web Design",
+    "fa": "طراحی وب",
+    "ar": "تصميم الويب",
+    "tr": "Web Tasarımı"
+   },
+   "percent": 100
+  },
+  {
+   "name": {
+    "en": "Print Design",
+    "fa": "طراحی چاپی",
+    "ar": "التصميم للطباعة",
+    "tr": "Baskı Tasarımı"
+   },
+   "percent": 65
+  },
+  {
+   "name": {
+    "en": "Logo Design",
+    "fa": "طراحی لوگو",
+    "ar": "تصميم الشعارات",
+    "tr": "Logo Tasarımı"
+   },
+   "percent": 80
+  },
+  {
+   "name": {
+    "en": "Graphic Design",
+    "fa": "طراحی گرافیک",
+    "ar": "التصميم الجرافيكي",
+    "tr": "Grafik Tasarım"
+   },
+   "percent": 90
+  }
+ ],
+ "skills_coding": [
+  {
+   "name": {
+    "en": "Web Developing",
+    "fa": "توسعه وب",
+    "ar": "تطوير الويب",
+    "tr": "Web Geliştirme"
+   },
+   "percent": 100
+  },
+  {
+   "name": {
+    "en": "Laravel Framework",
+    "fa": "فریم‌ورک لاراول",
+    "ar": "إطار Laravel",
+    "tr": "Laravel Framework"
+   },
+   "percent": 85
+  },
+  {
+   "name": {
+    "en": "Blockchain(Solidity)",
+    "fa": "بلاک‌چین (Solidity)",
+    "ar": "البلوكشين (Solidity)",
+    "tr": "Blockchain (Solidity)"
+   },
+   "percent": 80
+  },
+  {
+   "name": {
+    "en": "React",
+    "fa": "React",
+    "ar": "React",
+    "tr": "React"
+   },
+   "percent": 75
+  },
+  {
+   "name": {
+    "en": "VueJS",
+    "fa": "VueJS",
+    "ar": "VueJS",
+    "tr": "VueJS"
+   },
+   "percent": 70
+  },
+  {
+   "name": {
+    "en": "VSCode Extension Development",
+    "fa": "توسعه افزونه VSCode",
+    "ar": "تطوير إضافات VSCode",
+    "tr": "VSCode Eklenti Geliştirme"
+   },
+   "percent": 85
+  },
+  {
+   "name": {
+    "en": "Wireless and cable networking",
+    "fa": "شبکه‌های بی‌سیم و کابلی",
+    "ar": "الشبكات اللاسلكية والسلكية",
+    "tr": "Kablosuz ve kablolu ağ"
+   },
+   "percent": 80
+  }
+ ],
+ "skills_other": [
+  {
+   "name": {
+    "en": "Wireless and cable networking",
+    "fa": "شبکه‌های بی‌سیم و کابلی",
+    "ar": "الشبكات اللاسلكية والسلكية",
+    "tr": "Kablosuz ve kablolu ağ"
+   },
+   "percent": 80
+  }
+ ],
+ "knowledges": [
+  {
+   "text": {
+    "en": "VSCode Extensions",
+    "fa": "افزونه‌های VSCode",
+    "ar": "إضافات VSCode",
+    "tr": "VSCode Eklentileri"
+   }
+  },
+  {
+   "text": {
+    "en": "TypeScript",
+    "fa": "TypeScript",
+    "ar": "TypeScript",
+    "tr": "TypeScript"
+   }
+  },
+  {
+   "text": {
+    "en": "Blockchain",
+    "fa": "Blockchain",
+    "ar": "Blockchain",
+    "tr": "Blockchain"
+   }
+  },
+  {
+   "text": {
+    "en": "Trade",
+    "fa": "تجارت",
+    "ar": "التجارة",
+    "tr": "Ticaret"
+   }
+  },
+  {
+   "text": {
+    "en": "Laravel",
+    "fa": "Laravel",
+    "ar": "Laravel",
+    "tr": "Laravel"
+   }
+  },
+  {
+   "text": {
+    "en": "HTML",
+    "fa": "HTML",
+    "ar": "HTML",
+    "tr": "HTML"
+   }
+  },
+  {
+   "text": {
+    "en": "JavaScript",
+    "fa": "JavaScript",
+    "ar": "JavaScript",
+    "tr": "JavaScript"
+   }
+  },
+  {
+   "text": {
+    "en": "CSS",
+    "fa": "CSS",
+    "ar": "CSS",
+    "tr": "CSS"
+   }
+  },
+  {
+   "text": {
+    "en": "Bootstrap",
+    "fa": "Bootstrap",
+    "ar": "Bootstrap",
+    "tr": "Bootstrap"
+   }
+  },
+  {
+   "text": {
+    "en": "Marketing",
+    "fa": "بازاریابی",
+    "ar": "التسويق",
+    "tr": "Pazarlama"
+   }
+  },
+  {
+   "text": {
+    "en": "Print",
+    "fa": "چاپ",
+    "ar": "الطباعة",
+    "tr": "Baskı"
+   }
+  },
+  {
+   "text": {
+    "en": "Digital Design",
+    "fa": "طراحی دیجیتال",
+    "ar": "التصميم الرقمي",
+    "tr": "Dijital Tasarım"
+   }
+  },
+  {
+   "text": {
+    "en": "Social Media",
+    "fa": "شبکه‌های اجتماعی",
+    "ar": "وسائل التواصل الاجتماعي",
+    "tr": "Sosyal Medya"
+   }
+  },
+  {
+   "text": {
+    "en": "Time Management",
+    "fa": "مدیریت زمان",
+    "ar": "إدارة الوقت",
+    "tr": "Zaman Yönetimi"
+   }
+  },
+  {
+   "text": {
+    "en": "Communication",
+    "fa": "ارتباطات",
+    "ar": "التواصل",
+    "tr": "İletişim"
+   }
+  },
+  {
+   "text": {
+    "en": "Problem-Solving",
+    "fa": "حل مسئله",
+    "ar": "حل المشكلات",
+    "tr": "Problem Çözme"
+   }
+  },
+  {
+   "text": {
+    "en": "Social Networking",
+    "fa": "شبکه‌سازی اجتماعی",
+    "ar": "بناء العلاقات الاجتماعية",
+    "tr": "Sosyal Ağ Oluşturma"
+   }
+  },
+  {
+   "text": {
+    "en": "Flexibility",
+    "fa": "انعطاف‌پذیری",
+    "ar": "المرونة",
+    "tr": "Esneklik"
+   }
+  }
+ ],
+ "categories": [
+  {
+   "id": "company_site",
+   "label": {
+    "en": "Company site",
+    "fa": "سایت شرکتی",
+    "ar": "موقع شركة",
+    "tr": "Kurumsal Site"
+   }
+  },
+  {
+   "id": "shopping_site",
+   "label": {
+    "en": "Shopping site",
+    "fa": "سایت فروشگاهی",
+    "ar": "متجر إلكتروني",
+    "tr": "Alışveriş Sitesi"
+   }
+  },
+  {
+   "id": "web_application",
+   "label": {
+    "en": "Web application",
+    "fa": "وب‌اپلیکیشن",
+    "ar": "تطبيق ويب",
+    "tr": "Web Uygulaması"
+   }
+  },
+  {
+   "id": "api",
+   "label": {
+    "en": "Api Service",
+    "fa": "سرویس API",
+    "ar": "خدمة API",
+    "tr": "API Servisi"
+   }
+  },
+  {
+   "id": "smart_contract",
+   "label": {
+    "en": "Smart contract",
+    "fa": "قرارداد هوشمند",
+    "ar": "عقد ذكي",
+    "tr": "Akıllı Sözleşme"
+   }
+  },
+  {
+   "id": "vscode_extension",
+   "label": {
+    "en": "VSCode Extension",
+    "fa": "افزونه VSCode",
+    "ar": "إضافة VSCode",
+    "tr": "VSCode Eklentisi"
+   }
+  }
+ ],
+ "portfolio": [
+  {
+   "title": {
+    "en": "VSCode Persian Copilot",
+    "fa": "VSCode Persian Copilot",
+    "ar": "VSCode Persian Copilot",
+    "tr": "VSCode Persian Copilot"
+   },
+   "category": "vscode_extension",
+   "icon": "fas fa-code",
+   "image": "https://github.com/shahkochaki/VSCode-Persian-Copilot/raw/main/screenshots/hub-demo.jpg",
+   "url": "pages/VSCode-Persian-Copilot.html"
+  },
+  {
+   "title": {
+    "en": "Iran Notification",
+    "fa": "Iran Notification",
+    "ar": "Iran Notification",
+    "tr": "Iran Notification"
+   },
+   "category": "web_application",
+   "icon": "fa fa-file-alt",
+   "image": "img/portfolio/8.webp",
+   "url": "https://irnoti.com"
+  },
+  {
+   "title": {
+    "en": "Air Plus",
+    "fa": "Air Plus",
+    "ar": "Air Plus",
+    "tr": "Air Plus"
+   },
+   "category": "web_application",
+   "icon": "fa fa-file-alt",
+   "image": "img/portfolio/9.webp",
+   "url": "https://airplus.app"
+  },
+  {
+   "title": {
+    "en": "Multi-Language Lorem Generator",
+    "fa": "Multi-Language Lorem Generator",
+    "ar": "Multi-Language Lorem Generator",
+    "tr": "Multi-Language Lorem Generator"
+   },
+   "category": "web_application",
+   "icon": "fas fa-language",
+   "image": "https://github.com/shahkochaki/multi-language-lorem-with-categories/raw/main/src/logo.jpg",
+   "url": "pages/Multi-Language-Lorem-Generator.html"
+  },
+  {
+   "title": {
+    "en": "Tara In-Person Purchases",
+    "fa": "Tara In-Person Purchases",
+    "ar": "Tara In-Person Purchases",
+    "tr": "Tara In-Person Purchases"
+   },
+   "category": "web_application",
+   "icon": "fas fa-store",
+   "image": "img/portfolio/12.webp",
+   "url": "pages/Tara-In-Person-Purchases.html"
+  },
+  {
+   "title": {
+    "en": "Mehr Eghtesad Bank",
+    "fa": "Mehr Eghtesad Bank",
+    "ar": "Mehr Eghtesad Bank",
+    "tr": "Mehr Eghtesad Bank"
+   },
+   "category": "web_application",
+   "icon": "fa fa-file-alt",
+   "image": "img/portfolio/1.webp",
+   "url": "https://www.banksepah.ir"
+  },
+  {
+   "title": {
+    "en": "Daria Safar Iranian",
+    "fa": "Daria Safar Iranian",
+    "ar": "Daria Safar Iranian",
+    "tr": "Daria Safar Iranian"
+   },
+   "category": "web_application",
+   "icon": "fa fa-file-alt",
+   "image": "img/portfolio/10.webp",
+   "url": "https://dariasafar.com"
+  },
+  {
+   "title": {
+    "en": "SMSPon Services",
+    "fa": "SMSPon Services",
+    "ar": "SMSPon Services",
+    "tr": "SMSPon Services"
+   },
+   "category": "web_application",
+   "icon": "far fa-file-alt",
+   "image": "img/portfolio/2.webp",
+   "url": "https://smspon.ir"
+  },
+  {
+   "title": {
+    "en": "SMSPon Services",
+    "fa": "SMSPon Services",
+    "ar": "SMSPon Services",
+    "tr": "SMSPon Services"
+   },
+   "category": "web_application",
+   "icon": "far fa-file-alt",
+   "image": "img/portfolio/3.webp",
+   "url": "https://expon.io"
+  },
+  {
+   "title": {
+    "en": "Service01 Api Service",
+    "fa": "Service01 Api Service",
+    "ar": "Service01 Api Service",
+    "tr": "Service01 Api Service"
+   },
+   "category": "api",
+   "icon": "far fa-file-alt",
+   "image": "img/portfolio/11.webp",
+   "url": "https://webservice.service01.ir"
+  },
+  {
+   "title": {
+    "en": "SMSPon Services",
+    "fa": "SMSPon Services",
+    "ar": "SMSPon Services",
+    "tr": "SMSPon Services"
+   },
+   "category": "company_site",
+   "icon": "far fa-file-alt",
+   "image": "img/portfolio/4.webp",
+   "url": "http://shamsgmbh.de"
+  },
+  {
+   "title": {
+    "en": "SMSPon Services",
+    "fa": "SMSPon Services",
+    "ar": "SMSPon Services",
+    "tr": "SMSPon Services"
+   },
+   "category": "shopping_site",
+   "icon": "far fa-file-alt",
+   "image": "img/portfolio/5.webp",
+   "url": "https://smartdezh.com"
+  },
+  {
+   "title": {
+    "en": "Sepehr System",
+    "fa": "Sepehr System",
+    "ar": "Sepehr System",
+    "tr": "Sepehr System"
+   },
+   "category": "shopping_site",
+   "icon": "far fa-file-alt",
+   "image": "img/portfolio/6.webp",
+   "url": "https://sepehrsystems.ir"
+  },
+  {
+   "title": {
+    "en": "Ocean Hub",
+    "fa": "Ocean Hub",
+    "ar": "Ocean Hub",
+    "tr": "Ocean Hub"
+   },
+   "category": "company_site",
+   "icon": "far fa-file-alt",
+   "image": "img/portfolio/7.webp",
+   "url": "http://oceanhubintl.no"
+  }
+ ],
+ "media": [
+  {
+   "category": {
+    "en": "Mentoring",
+    "fa": "Mentoring",
+    "ar": "Mentoring",
+    "tr": "Mentoring"
+   },
+   "image": "img/media/media_post_1.webp",
+   "date": "06 Feb 2019",
+   "title": {
+    "en": "The first course of the Student Entrepreneurship Camp",
+    "fa": "The first course of the Student Entrepreneurship Camp",
+    "ar": "The first course of the Student Entrepreneurship Camp",
+    "tr": "The first course of the Student Entrepreneurship Camp"
+   },
+   "url": "#"
+  },
+  {
+   "category": {
+    "en": "Mentoring",
+    "fa": "Mentoring",
+    "ar": "Mentoring",
+    "tr": "Mentoring"
+   },
+   "image": "img/media/media_post_2.webp",
+   "date": "08 Feb 2019",
+   "title": {
+    "en": "The first course of the Student Entrepreneurship Camp",
+    "fa": "The first course of the Student Entrepreneurship Camp",
+    "ar": "The first course of the Student Entrepreneurship Camp",
+    "tr": "The first course of the Student Entrepreneurship Camp"
+   },
+   "url": "#"
+  },
+  {
+   "category": {
+    "en": "Mentoring",
+    "fa": "Mentoring",
+    "ar": "Mentoring",
+    "tr": "Mentoring"
+   },
+   "image": "img/media/media_post_3.webp",
+   "date": "08 Feb 2019",
+   "title": {
+    "en": "The first course of the Student Entrepreneurship Camp",
+    "fa": "The first course of the Student Entrepreneurship Camp",
+    "ar": "The first course of the Student Entrepreneurship Camp",
+    "tr": "The first course of the Student Entrepreneurship Camp"
+   },
+   "url": "#"
+  },
+  {
+   "category": {
+    "en": "Mentoring",
+    "fa": "Mentoring",
+    "ar": "Mentoring",
+    "tr": "Mentoring"
+   },
+   "image": "img/media/media_post_4.webp",
+   "date": "08 Feb 2019",
+   "title": {
+    "en": "The first course of the Student Entrepreneurship Camp",
+    "fa": "The first course of the Student Entrepreneurship Camp",
+    "ar": "The first course of the Student Entrepreneurship Camp",
+    "tr": "The first course of the Student Entrepreneurship Camp"
+   },
+   "url": "#"
+  },
+  {
+   "category": {
+    "en": "Mentoring",
+    "fa": "Mentoring",
+    "ar": "Mentoring",
+    "tr": "Mentoring"
+   },
+   "image": "img/media/media_post_5.webp",
+   "date": "08 Feb 2019",
+   "title": {
+    "en": "The first course of the Student Entrepreneurship Camp",
+    "fa": "The first course of the Student Entrepreneurship Camp",
+    "ar": "The first course of the Student Entrepreneurship Camp",
+    "tr": "The first course of the Student Entrepreneurship Camp"
+   },
+   "url": "#"
+  },
+  {
+   "category": {
+    "en": "Mentoring",
+    "fa": "Mentoring",
+    "ar": "Mentoring",
+    "tr": "Mentoring"
+   },
+   "image": "img/media/media_post_6.webp",
+   "date": "08 Feb 2019",
+   "title": {
+    "en": "The first course of the Student Entrepreneurship Camp",
+    "fa": "The first course of the Student Entrepreneurship Camp",
+    "ar": "The first course of the Student Entrepreneurship Camp",
+    "tr": "The first course of the Student Entrepreneurship Camp"
+   },
+   "url": "#"
+  }
+ ]
+}

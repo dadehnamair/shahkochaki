@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /contact_form/
+Disallow: /api/
+
+Sitemap: https://shahkochaki.ir/sitemap.xml
