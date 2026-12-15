@@ -1,80 +1,69 @@
 <?php
 
-// configure
-$from = 'info@yourdomain.com'; // Replace it with Your Hosting Admin email. REQUIRED!
-$sendTo = 'your@mail.com'; // Replace it with Your email. REQUIRED!
+header('Content-Type: application/json');
+
+$from = getenv('MAIL_FROM') ?: 'no-reply@localhost';
+$sendTo = getenv('CONTACT_TO');
+$secret = getenv('RECAPTCHA_SECRET');
 $subject = 'New message from contact form';
-$fields = array('name' => 'Name', 'email' => 'Email', 'subject' => 'Subject', 'message' => 'Message'); // array variable name => Text to appear in the email. If you added or deleted a field in the contact form, edit this array.
-$okMessage = 'Contact form successfully submitted. Thank you, I will get back to you soon!';
-$errorMessage = 'There was an error while submitting the form. Please try again later';
+$fields = ['name' => 'Name', 'email' => 'Email', 'subject' => 'Subject', 'message' => 'Message'];
 
-// let's do the sending
+function respond(string $type, string $message): void
+{
+    echo json_encode(['type' => $type, 'message' => $message]);
+    exit;
+}
 
-if(isset($_POST['g-recaptcha-response']) && !empty($_POST['g-recaptcha-response'])):
-    //your site secret key
-    $secret = '6LdqmCAUAAAAANONcPUkgVpTSGGqm60cabVMVaON';
-    //get verify response data
+if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
+    http_response_code(405);
+    respond('danger', 'Method not allowed');
+}
 
-    $c = curl_init('https://www.google.com/recaptcha/api/siteverify?secret='.$secret.'&response='.$_POST['g-recaptcha-response']);
-    curl_setopt($c, CURLOPT_RETURNTRANSFER, 1);
-    $verifyResponse = curl_exec($c);
+if (empty($_POST['g-recaptcha-response'])) {
+    respond('danger', 'Please click on the reCAPTCHA box.');
+}
 
-    $responseData = json_decode($verifyResponse);
-    if($responseData->success):
+// تایید ریکپچا (secret از env، با POST)
+$c = curl_init('https://www.google.com/recaptcha/api/siteverify');
+curl_setopt_array($c, [
+    CURLOPT_RETURNTRANSFER => true,
+    CURLOPT_POST => true,
+    CURLOPT_POSTFIELDS => http_build_query([
+        'secret' => $secret,
+        'response' => $_POST['g-recaptcha-response'],
+        'remoteip' => $_SERVER['REMOTE_ADDR'] ?? '',
+    ]),
+    CURLOPT_TIMEOUT => 10,
+]);
+$verify = json_decode((string) curl_exec($c));
+curl_close($c);
 
-        try
-        {
-            $emailText = nl2br("You have new message from Contact Form\n");
+if (empty($verify->success)) {
+    respond('danger', 'Robot verification failed, please try again.');
+}
 
-            foreach ($_POST as $key => $value) {
+$email = trim($_POST['email'] ?? '');
+if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
+    respond('danger', 'Please enter a valid email address.');
+}
 
-                if (isset($fields[$key])) {
-                    $emailText .= nl2br("$fields[$key]: $value\n");
-                }
-            }
+$body = "You have new message from Contact Form<br>\n";
+foreach ($fields as $key => $label) {
+    $value = htmlspecialchars(trim($_POST[$key] ?? ''), ENT_QUOTES, 'UTF-8');
+    $body .= "$label: " . nl2br($value) . "<br>\n";
+}
 
-            $headers = array('Content-Type: text/html; charset="UTF-8";',
-                'From: ' . $from,
-                'Reply-To: ' . $from,
-                'Return-Path: ' . $from,
-            );
-            
-            mail($sendTo, $subject, $emailText, implode("\n", $headers));
+// جلوگیری از header injection: ایمیل کاربر فقط پس از اعتبارسنجی در Reply-To
+$headers = implode("\r\n", [
+    'MIME-Version: 1.0',
+    'Content-Type: text/html; charset="UTF-8"',
+    'From: ' . $from,
+    'Reply-To: ' . $email,
+]);
 
-            $responseArray = array('type' => 'success', 'message' => $okMessage);
-        }
-        catch (\Exception $e)
-        {
-            $responseArray = array('type' => 'danger', 'message' => $errorMessage);
-        }
+if ($sendTo && @mail($sendTo, $subject, $body, $headers)) {
+    respond('success', 'Contact form successfully submitted. Thank you, I will get back to you soon!');
+}
 
-        if (!empty($_SERVER['HTTP_X_REQUESTED_WITH']) && strtolower($_SERVER['HTTP_X_REQUESTED_WITH']) == 'xmlhttprequest') {
-            $encoded = json_encode($responseArray);
-
-            header('Content-Type: application/json');
-
-            echo $encoded;
-        }
-        else {
-            echo $responseArray['message'];
-        }
-
-    else:
-        $errorMessage = 'Robot verification failed, please try again.';
-        $responseArray = array('type' => 'danger', 'message' => $errorMessage);
-        $encoded = json_encode($responseArray);
-
-            header('Content-Type: application/json');
-
-            echo $encoded;
-    endif;
-else:
-    $errorMessage = 'Please click on the reCAPTCHA box.';
-    $responseArray = array('type' => 'danger', 'message' => $errorMessage);
-    $encoded = json_encode($responseArray);
-
-            header('Content-Type: application/json');
-
-            echo $encoded;
-endif;
-
+error_log('contact_form: mail() failed');
+respond('danger', 'There was an error while submitting the form. Please try again later');

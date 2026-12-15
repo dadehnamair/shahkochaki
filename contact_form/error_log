@@ -1,4 +1,0 @@
-[01-Dec-2025 23:09:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mail() in /home/shahkoch/public_html/contact_form/contact_form.php:42
-Stack trace:
-#0 {main}
-  thrown in /home/shahkoch/public_html/contact_form/contact_form.php on line 42

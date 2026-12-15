@@ -1,25 +1,16 @@
-
 RewriteEngine on
-RewriteCond %{HTTPS} off
-RewriteCond %{HTTP:X-Forwarded-SSL} !on
-RewriteCond %{HTTP_HOST} ^shahkochaki\.ir$ [OR]
-RewriteCond %{HTTP_HOST} ^www\.shahkochaki\.ir$
-RewriteRule ^/?$ "https\:\/\/shahkochaki\.ir\/" [R=301,L]
+
+# ریدایرکت به HTTPS (پشت reverse proxy با X-Forwarded-Proto تشخیص داده می‌شود)
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteCond %{HTTP_HOST} ^(www\.)?shahkochaki\.ir$ [NC]
+RewriteRule ^ https://shahkochaki.ir%{REQUEST_URI} [R=301,L]
 
 RewriteRule ^api/license/verify$ /app/api/controller/license-api.php [L,QSA]
 RewriteRule ^vscode-persian-copilot$ /pages/VSCode-Persian-Copilot.html [L]
 RewriteRule ^tara-in-person-purchases$ /pages/Tara-In-Person-Purchases.html [L]
 RewriteRule ^multi-language-lorem-with-categories$ /pages/Multi-Language-Lorem-Generator.html [L]
-RewriteCond %{HTTP_HOST} ^11v\.ir$ [OR]
-RewriteCond %{HTTP_HOST} ^www\.11v\.ir$
-RewriteRule ^/?$ "https\:\/\/shahkochaki\.ir\/" [R=301,L]
-RewriteCond %{HTTP_HOST} ^7db\.ir$ [OR]
-RewriteCond %{HTTP_HOST} ^www\.7db\.ir$
-RewriteRule ^/?$ "https\:\/\/shahkochaki\.ir\/" [R=301,L]
 
-# php -- BEGIN cPanel-generated handler, do not edit
-# Set the “ea-php81” package as the default “PHP” programming language.
-<IfModule mime_module>
-  AddHandler application/x-httpd-ea-php81 .php .php8 .phtml
-</IfModule>
-# php -- END cPanel-generated handler, do not edit
+# دامنه‌های کوتاه
+RewriteCond %{HTTP_HOST} ^(www\.)?(11v|7db)\.ir$ [NC]
+RewriteRule ^/?$ https://shahkochaki.ir/ [R=301,L]
