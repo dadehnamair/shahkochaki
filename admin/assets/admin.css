@@ -1,3 +1,4 @@
+@font-face{font-family:Vazirmatn;src:url(fonts/Vazirmatn-Variable.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
 *{box-sizing:border-box}
 body{margin:0;background:#16181d;color:#e4e6eb;font:15px/1.7 Vazirmatn,Tahoma,system-ui,sans-serif;display:flex;min-height:100vh}
 a{color:#f58545;text-decoration:none}
@@ -15,6 +16,7 @@ h1{font-size:24px;margin:0 0 18px;color:#fff}h2{font-size:18px;margin:26px 0 10p
 .ml{display:flex;align-items:flex-start;gap:8px;margin-bottom:6px}.lg{flex:none;width:32px;text-align:center;background:#2b303a;border-radius:4px;font-size:11px;padding:6px 0;margin-top:2px;color:#aab}
 input[type=text],input[type=number],input[type=date],input:not([type]),input[type=password],select,textarea{width:100%;background:#0f1115;color:#e4e6eb;border:1px solid #333845;border-radius:6px;padding:8px 10px;font:inherit}
 input:focus,select:focus,textarea:focus{outline:none;border-color:#f58545}
+input,select,textarea,button{font-family:inherit}
 textarea{resize:vertical;min-height:70px}
 .ml input,.ml textarea{flex:1}
 .ctr{font-size:11px;color:#8b909c;margin-inline-start:6px}.ctr.bad{color:#ff7b7b}.ctr.good{color:#6fd08c}
